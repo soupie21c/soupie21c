@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [How I use AI as a solo designer](https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4) · UX Collective · 2026-11-27
-- [Machines are trying to get gut feelings while you’re telling me to ignore mine](https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4) · UX Collective · 2026-11-26
-- [Things you’re not supposed to say on LinkedIn](https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4) · UX Collective · 2026-11-25
+- [AI와 함께 일하는 것이 우리에게 미치는 영향](https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4) · UX Collective · 2026-11-28
+- [Claude가 작성한 코드를 최대 16배, 코드 섹션당 97%까지 줄이는 방법](https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4) · UX Collective · 2026-11-28
+- [일본에는 없는 휴일 다음 날](https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4) · UX Collective · 2026-11-28
 <!-- DESIGN_NEWS:END -->
 
 
