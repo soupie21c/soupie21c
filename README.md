@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [We’ve designed away the disagreement](https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4) · UX Collective · 2026-11-30
-- [What AI is doing to us, How to write skills, Are we building better things](https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4) · UX Collective · 2026-11-30
-- [Shut up and drive](https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4) · UX Collective · 2026-11-30
+- [소리 내어 말하기: 디자인에서 가장 시급한 문제 중 하나에 대한 해답](https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4) · UX Collective · 2026-12-01
+- [끝없이 이어지는 네트워킹 이벤트에 참여하고 계십니다.](https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4) · UX Collective · 2026-12-01
+- [미디어 리터러시 차트 작성: 색상, 대비 및 '장벽이 낮은' 미디어의 희소성](https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4) · UX Collective · 2026-12-01
 <!-- DESIGN_NEWS:END -->
 
 
