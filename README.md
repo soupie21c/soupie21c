@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
+- [Hope lies where autocracies fail](https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-03
 - [We trust AI now. We just want someone to blame when it’s wrong.](https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-03
 - [The designer you can’t afford to cut](https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4) · UX Collective · 2026-12-02
-- [Missing trash cans, shifting norms](https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4) · UX Collective · 2026-12-02
 <!-- DESIGN_NEWS:END -->
 
 
