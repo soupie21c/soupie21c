@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [Hope lies where autocracies fail](https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-03
-- [We trust AI now. We just want someone to blame when it’s wrong.](https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-03
-- [The designer you can’t afford to cut](https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4) · UX Collective · 2026-12-02
+- [더 잘 쓰려면 규칙을 깨세요](https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4) · UX Collective · 2026-12-04
+- [디자인 시스템을 통합하는 사람들](https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4) · UX Collective · 2026-12-04
+- [권위주의 정권이 실패하는 곳에 희망이 있다](https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-03
 <!-- DESIGN_NEWS:END -->
 
 
