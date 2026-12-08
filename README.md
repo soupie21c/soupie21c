@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [A forklift to pick a daisy](https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4) · UX Collective · 2026-12-06
-- [To write better, break the rules](https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4) · UX Collective · 2026-12-04
-- [The people who hold design systems together](https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4) · UX Collective · 2026-12-04
+- [의견 차이를 고려한 디자인, AI 수용, 2026년 디자인 어워드](https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4) · UX Collective · 2026-12-08
+- [디자이너가 AI 평가에 적용하는 인간 중심적 접근 방식](https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4) · UX Collective · 2026-12-08
+- [우리는 왜 탐욕을 싫어하면서도 부자가 되는 것을 좋아할까요?](https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-07
 <!-- DESIGN_NEWS:END -->
 
 
