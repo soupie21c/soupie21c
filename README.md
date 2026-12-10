@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [기능으로서의 케어](https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4) · UX Collective · 2026-12-08
-- [경영진과의 디자인 관련 대화가 탁월하고 간결해야 하는 이유](https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4) · UX Collective · 2026-12-08
-- [조직의 사고 방식이 디자인의 다음 경계선이 될까요?](https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4) · UX Collective · 2026-12-08
+- [임시 사랑: 왜 '데슬로핑'이 너무 늦게 이루어지는가](https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4) · UX Collective · 2026-12-09
+- [AI 슬롭에는 작성자가 있습니다.](https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4) · UX Collective · 2026-12-09
+- [새로운 Smashing 북인 '성숙해지는 디자인 시스템'을 만나보세요.](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/) · Smashing Magazine · 2026-12-09
 <!-- DESIGN_NEWS:END -->
 
 
