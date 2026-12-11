@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [임시 사랑: 왜 '데슬로핑'이 너무 늦게 이루어지는가](https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4) · UX Collective · 2026-12-09
-- [AI 슬롭에는 작성자가 있습니다.](https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4) · UX Collective · 2026-12-09
-- [새로운 Smashing 북인 '성숙해지는 디자인 시스템'을 만나보세요.](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/) · Smashing Magazine · 2026-12-09
+- [모두가 형편없는 디자이너입니다. 디자인이 간과되는 이유](https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
+- [이런 장면은 이미 본 적이 있습니다. 과거의 기술 혁명이 AI에 대해 시사하는 바](https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
+- [디자인, 변호사를 만나다](https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
 <!-- DESIGN_NEWS:END -->
 
 
