@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
+- [귀사의 항공기는 최악의 상황을 견딜 수 있도록 설계되었습니다. 귀사의 제품은 왜 그렇지 않나요?](https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4) · UX Collective · 2026-12-11
+- [미래의 비밀: 플랫 디자인을 넘어 인터랙티브 경험으로](https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/) · Smashing Magazine · 2026-12-11
 - [모두가 형편없는 디자이너입니다. 디자인이 간과되는 이유](https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
-- [이런 장면은 이미 본 적이 있습니다. 과거의 기술 혁명이 AI에 대해 시사하는 바](https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
-- [디자인, 변호사를 만나다](https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-10
 <!-- DESIGN_NEWS:END -->
 
 
