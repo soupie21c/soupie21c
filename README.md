@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [충성도 높은 사용자를 잃는 방법](https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4) · UX Collective · 2026-12-13
-- [모든 방해 요소는 아직 구축하지 않은 도구입니다.](https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4) · UX Collective · 2026-12-13
-- [코딩에 대해 배우면서 AI를 활용한 디자인 방식이 어떻게 달라졌는지](https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4) · UX Collective · 2026-12-13
+- [무대 뒤 이야기: 게임화 및 AI에서 투명성의 중요성](https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
+- [AI를 활용한 디자인: Design Matters Tokyo 2026에서 배운 것](https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
+- [대답하지 말고, 내가 어디에 있는지 보여줘.](https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
 <!-- DESIGN_NEWS:END -->
 
 
