@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [무대 뒤 이야기: 게임화 및 AI에서 투명성의 중요성](https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
-- [AI를 활용한 디자인: Design Matters Tokyo 2026에서 배운 것](https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
-- [대답하지 말고, 내가 어디에 있는지 보여줘.](https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4) · UX Collective · 2026-12-14
+- [AI의 잘못이 아닙니다. AI를 소유한 사람들이 문제입니다.](https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
+- [40년 전의 디자인 솔루션이 새로운 AI 문제를 해결하는 데 어떻게 도움이 될 수 있을까요?](https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4) · UX Collective · 2026-12-15
+- [휴먼인루프 AI에는 '승인' 버튼 이상의 것이 필요합니다.](https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4) · UX Collective · 2026-12-15
 <!-- DESIGN_NEWS:END -->
 
 
