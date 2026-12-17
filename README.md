@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
+- [솔직한 대화 유지하기](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
+- [AI 덕분에 누구나 결정하기 전에 프로토타입이 완성된 것처럼 보였습니다.](https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
 - [AI의 잘못이 아닙니다. AI를 소유한 사람들이 문제입니다.](https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
-- [40년 전의 디자인 솔루션이 새로운 AI 문제를 해결하는 데 어떻게 도움이 될 수 있을까요?](https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4) · UX Collective · 2026-12-15
-- [휴먼인루프 AI에는 '승인' 버튼 이상의 것이 필요합니다.](https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4) · UX Collective · 2026-12-15
 <!-- DESIGN_NEWS:END -->
 
 
