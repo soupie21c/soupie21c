@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [솔직한 대화 유지하기](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
-- [AI 덕분에 누구나 결정하기 전에 프로토타입이 완성된 것처럼 보였습니다.](https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
-- [AI의 잘못이 아닙니다. AI를 소유한 사람들이 문제입니다.](https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4) · UX Collective · 2026-12-16
+- [GTA VI의 '지글노믹스'](https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
+- [안전한 AI를 선택한다는 것은 뒤처지기 위해 프리미엄을 지불하는 것을 의미합니다.](https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
+- [Vibe Coding의 접근성 부채](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/) · Smashing Magazine · 2026-12-17
 <!-- DESIGN_NEWS:END -->
 
 
