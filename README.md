@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [미국 법무부(DOJ)의 ADA 타이틀 II 웹 접근성 규정 설명](https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4) · UX Collective · 2026-12-18
-- [GTA VI의 '지글노믹스'](https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
-- [안전한 AI를 선택한다는 것은 뒤처지기 위해 프리미엄을 지불하는 것을 의미합니다.](https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
+- [DOJ’s ADA Title II web accessibility rule explained](https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4) · UX Collective · 2026-12-18
+- [The “jigglenomics” of GTA VI](https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
+- [The safe AI choice means paying a premium to fall behind](https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
 <!-- DESIGN_NEWS:END -->
 
 
