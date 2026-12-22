@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [우리가 인용하지만 결코 읽지 않는 규칙](https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4) · UX Collective · 2026-12-20
-- [미국 법무부(DOJ)의 ADA 타이틀 II 웹 접근성 규정 설명](https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4) · UX Collective · 2026-12-18
-- [GTA VI의 '지글노믹스'](https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4) · UX Collective · 2026-12-17
+- [패션 디자이너가 픽셀이 아닌 원단으로 스케치하는 이유](https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
+- [AI가 아니라 자아가 디자이너의 몰락을 가져올 것입니다.](https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
+- [인간의 개입, GTA VI, 형편없는 아이디어](https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
 <!-- DESIGN_NEWS:END -->
 
 
