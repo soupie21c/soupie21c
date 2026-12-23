@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [패션 디자이너가 픽셀이 아닌 원단으로 스케치하는 이유](https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
-- [AI가 아니라 자아가 디자이너의 몰락을 가져올 것입니다.](https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
-- [인간의 개입, GTA VI, 형편없는 아이디어](https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4) · UX Collective · 2026-12-21
+- [2주 후에도 여전히 유효한 디자인 승인을 받는 방법](https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
+- [2027년 콘텐츠 분야에서 살아남는(그리고 성공하는) 방법](https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
+- [Arc와의 작별](https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
 <!-- DESIGN_NEWS:END -->
 
 
