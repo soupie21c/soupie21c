@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [2주 후에도 여전히 유효한 디자인 승인을 받는 방법](https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
+- [AI가 디자이너의 실제 업무에 대해 다시 생각하게 만든 한 해](https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4) · UX Collective · 2026-12-23
+- [2주 후에도 유효한 디자인 승인을 받는 방법](https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
 - [2027년 콘텐츠 분야에서 살아남는(그리고 성공하는) 방법](https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
-- [Arc와의 작별](https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
 <!-- DESIGN_NEWS:END -->
 
 
