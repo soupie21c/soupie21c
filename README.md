@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [AI가 디자이너의 실제 업무에 대해 다시 생각하게 만든 한 해](https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4) · UX Collective · 2026-12-23
-- [2주 후에도 유효한 디자인 승인을 받는 방법](https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
-- [2027년 콘텐츠 분야에서 살아남는(그리고 성공하는) 방법](https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4) · UX Collective · 2026-12-22
+- [유광 버튼에서 리퀴드 글라스까지](https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [도구가 우리와 함께 생각하기 시작하면 어떻게 될까요?](https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4) · UX Collective · 2026-12-24
+- [누구에게 충분하다는 겁니까?](https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4) · UX Collective · 2026-12-24
 <!-- DESIGN_NEWS:END -->
 
 
