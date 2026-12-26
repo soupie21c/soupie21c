@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [유광 버튼에서 리퀴드 글라스까지](https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
-- [도구가 우리와 함께 생각하기 시작하면 어떻게 될까요?](https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4) · UX Collective · 2026-12-24
-- [누구에게 충분하다는 겁니까?](https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4) · UX Collective · 2026-12-24
+- [A product manager’s 24 reflections on 2026](https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [From glossy buttons to Liquid Glass](https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
 <!-- DESIGN_NEWS:END -->
 
 
