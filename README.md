@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [A product manager’s 24 reflections on 2026](https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
-- [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
-- [From glossy buttons to Liquid Glass](https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [UX 리서치 종합을 AI에 위임할 때의 위험성](https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4) · UX Collective · 2026-12-27
+- [2026년에 대한 제품 매니저의 24가지 성찰](https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [인간 중심은 실패하는 브랜드입니다.](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
 <!-- DESIGN_NEWS:END -->
 
 
