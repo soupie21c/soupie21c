@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [일본 새해에 가장 좋아하는 디자인](https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4) · UX Collective · 2026-12-28
-- [UX 리서치 종합을 AI에 위임할 때의 위험성](https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4) · UX Collective · 2026-12-27
-- [2026년에 대한 제품 매니저의 24가지 성찰](https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4) · UX Collective · 2026-12-25
+- [One of your most valuable design skills is explaining what you rejected](https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
+- [Decoding the future: The evolution of human experience](https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
+- [I wrote my own AI syllabus. Here’s what the second half taught me.](https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
 <!-- DESIGN_NEWS:END -->
 
 
