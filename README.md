@@ -23,9 +23,9 @@
 ### 오늘의 UI/UX 뉴스
 
 <!-- DESIGN_NEWS:START -->
-- [One of your most valuable design skills is explaining what you rejected](https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
-- [Decoding the future: The evolution of human experience](https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
-- [I wrote my own AI syllabus. Here’s what the second half taught me.](https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
+- [가장 가치 있는 디자인 스킬 중 하나는 거부한 이유를 설명하는 것입니다.](https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
+- [미래 해독: 인간 경험의 진화](https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
+- [저는 저만의 AI 강의 계획서를 작성했습니다. 후반부에서 배운 점은 다음과 같습니다.](https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4) · UX Collective · 2026-12-29
 <!-- DESIGN_NEWS:END -->
 
 
